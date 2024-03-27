@@ -1,0 +1,1 @@
+- How to deal with categorical variables: https://github.com/jmsigner/amt/issues/94
